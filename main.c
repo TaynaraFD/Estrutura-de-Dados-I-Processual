@@ -11,10 +11,10 @@ int main()
     int *vetorOriginal;
     int *vetorCopia;
 
-    clock_t inicio, fim;
+    clock_t inicio, fim; // Armazenar valores de tempo obtidos
     double tempoGasto;
 
-    // Inicializa os numeros aleatorios
+    //inicializa o gerador de números aleatórios
     srand(time(NULL));
 
     while (continuar == 1)
@@ -64,7 +64,7 @@ int main()
             continue;
         }
 
-        // Aloca memoria para os dois vetores
+        // Reserva espaço de forma dinâmica alocando memoria para os dois vetores
         vetorOriginal = malloc(tamanho * sizeof(int));
         vetorCopia = malloc(tamanho * sizeof(int));
 
@@ -80,7 +80,7 @@ int main()
         // Preenche o vetor de acordo com a escolha
         if (opcaoTipo == 1)
         {
-            // Gera numeros aleatorios
+        // Gera numeros aleatorios
             for (i = 0; i < tamanho; i++)
             {
                 vetorOriginal[i] = rand() % 100000;
@@ -88,7 +88,7 @@ int main()
         }
         else if (opcaoTipo == 2)
         {
-            // Preenche o vetor em ordem crescente
+        // Preenche o vetor em ordem crescente
             for (i = 0; i < tamanho; i++)
             {
                 vetorOriginal[i] = i;
@@ -96,7 +96,7 @@ int main()
         }
         else
         {
-            // Preenche o vetor em ordem decrescente
+        // Preenche o vetor em ordem decrescente
             for (i = 0; i < tamanho; i++)
             {
                 vetorOriginal[i] = tamanho - i;
@@ -142,11 +142,11 @@ int main()
         tempoGasto = ((double)(fim - inicio) / CLOCKS_PER_SEC) * 1000;
         printf("bubble sort %.3f ms\n", tempoGasto);
 
-        // Libera a memoria utilizada
+        // Libera a memoria que foi usada
         free(vetorOriginal);
         free(vetorCopia);
 
-        printf("\nDeseja realizar outro teste?\n");
+        printf("\n Quer realizar outro teste?\n");
         printf("1 - Sim\n");
         printf("0 - Nao\n");
         scanf("%d", &continuar);
