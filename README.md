@@ -5,6 +5,7 @@ O programa permite escolher o tamanho do vetor (100 - 1.000 - 10.000 - 100.000 -
 
 Para execução no VScode use:
 gcc main.c -o ordenacao
+
 .\ordenacao.exe
 
 
